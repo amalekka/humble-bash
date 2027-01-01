@@ -1,0 +1,11 @@
+{
+  "contracts": [
+    {
+      "name": "HumbleBash87a7",
+      "args": {
+        "gd_": "${GOODDOLLAR}",
+        "publisher_": "${DEPLOYER}"
+      }
+    }
+  ]
+}
